@@ -154,7 +154,7 @@ The notebook is structured in 6 sequential steps:
 | **Step 3** | Cohort assignment — `Cohort` (YYYY-MM from Origination Date), `Months on Book` (floor of days ÷ 30) |
 | **Step 4** | Cohort summary table — assets, advances, total collected, Payment MOIC, Cumulative MOIC per cohort |
 | **Step 5** | MOIC curve computation — period collection, cumulative collection, pivot table (MOB × Cohort), forward-fill for gap periods |
-| **Step 6** | Visualization — vintage curve chart, single-asset cohorts excluded dynamically, 300 DPI export |
+| **Step 6** | Visualization — vintage curve chart, single-asset cohorts styled as muted slate-grey dashed lines, 300 DPI export |
 
 ---
 
@@ -214,7 +214,7 @@ Curves follow a predictable recovery arc across all cohorts:
 Some cohorts have months with zero collections (no payment activity). The cumulative MOIC curve is **forward-filled** across those gaps so the chart correctly shows a flat line during silent periods — rather than a misleading diagonal implying gradual growth.
 
 ### D. Outlier Management
-Cohorts **2025-09**, **2025-10**, and **2026-01** each contain only 1 asset and are excluded from the vintage chart automatically (derived dynamically from the summary table). They are still reported in the cohort summary table for completeness.
+Cohorts **2025-09**, **2025-10**, and **2026-01** each contain only 1 asset. To ensure comprehensive portfolio visibility while maintaining visual hierarchy, they are plotted as **thin, muted slate-grey dashed lines (`--`)** and labeled as outliers in the legend. This presents a complete view of the entire timeline without letting their statistically sparse, high-noise curves distract from the primary historical vintages.
 
 ---
 
