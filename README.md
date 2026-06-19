@@ -23,7 +23,7 @@
 
 ## 1. Project Overview
 
-**SahajMobile** is an EMI (Easy Monthly Installment) phone financing company where users take out a loan to purchase a phone and repay it in weekly or monthly installments.
+**XYZ** is an EMI (Easy Monthly Installment) phone financing company where users take out a loan to purchase a phone and repay it in weekly or monthly installments.
 
 This project analyses historical installment payment data to answer:
 - How quickly does each origination cohort recover its initial advance?
@@ -199,7 +199,7 @@ The notebook is structured in 6 sequential steps:
 
 ## 11. Key Visual & Business Insights
 
-![SahajMobile MOIC Vintage Curves](output/moic_curve.png)
+![XYZ MOIC Vintage Curves](output/moic_curve.png)
 
 ### A. Exceptional Collection Performance
 Every 2024 cohort sits comfortably above the **1.0x breakeven line**. The **2024-09 cohort leads at 1.39x**, followed by **2024-04 and 2024-08 at 1.37x**, indicating strong and consistent over-recovery of the original advance.
